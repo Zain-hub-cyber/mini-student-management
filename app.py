@@ -83,7 +83,6 @@ def delete_student(student_id):
         "DELETE FROM students WHERE id = ?",
         (student_id,)
     )
-
     conn.commit()
     conn.close()
 
