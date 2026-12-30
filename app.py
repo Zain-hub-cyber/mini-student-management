@@ -79,7 +79,7 @@ def add_student():
 @app.route("/delete/<int:student_id>", methods=["POST"])
 def delete_student(student_id):
     conn = get_db_connection()
-    
+
 
     conn.execute(
         "DELETE FROM students WHERE id = ?",
